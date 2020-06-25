@@ -2,8 +2,9 @@
 
 ## Video Links:
 
-* [Horseshoe Slough](https://youtu.be/_4W_UdUIVKk) (June 23)
-* [PAD 58/Lake 540](https://youtu.be/442tqEhA4fk) (June 23)
+* [Lake 50](https://youtu.be/eohzysco3YQ) (June 24)
+* [Horseshoe Slough](https://youtu.be/2AJ9iIS7ji4) (June 23; Re-render June 24)
+* [PAD 58/Lake 540](https://youtu.be/ix_AzBgosVc) (June 23; Re-render June 24)
 
 ### Older Links.
 
