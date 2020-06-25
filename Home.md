@@ -2,6 +2,7 @@
 
 ## Video Links:
 
+* [PAD 5b](https://youtu.be/INsn6X5t3vQ) (June 24)
 * [PAD 37](https://youtu.be/UHseercT3Zg) (June 24)
 * [Lake 50](https://youtu.be/eohzysco3YQ) (June 24)
 * [Horseshoe Slough](https://youtu.be/2AJ9iIS7ji4) (June 23; Re-render June 24)
