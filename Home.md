@@ -2,6 +2,7 @@
 
 ## Video Links:
 
+* [Flett Lake](https://youtu.be/GGjotrUS3t4) (June 26)
 * [Edward Lake](https://youtu.be/UeVcYkVi4PQ) (June 25)
 * [Lake 582](https://youtu.be/JA52hSLNN1c) (June 25)
 * [PAD 5b](https://youtu.be/INsn6X5t3vQ) (June 24)
