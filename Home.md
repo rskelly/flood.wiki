@@ -2,6 +2,7 @@
 
 ## Video Links:
 
+* [Edward Lake](https://youtu.be/UeVcYkVi4PQ) (June 25)
 * [Lake 582](https://youtu.be/JA52hSLNN1c) (June 25)
 * [PAD 5b](https://youtu.be/INsn6X5t3vQ) (June 24)
 * [PAD 37](https://youtu.be/UHseercT3Zg) (June 24)
