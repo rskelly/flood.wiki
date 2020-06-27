@@ -2,6 +2,7 @@
 
 ## Video Links:
 
+* [Lake 565](https://youtu.be/EM4otcY2vTk) (June 26)
 * [Flett Lake](https://youtu.be/GGjotrUS3t4) (June 26)
 * [Edward Lake](https://youtu.be/UeVcYkVi4PQ) (June 25)
 * [Lake 582](https://youtu.be/JA52hSLNN1c) (June 25)
